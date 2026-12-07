@@ -1,0 +1,21 @@
+name: exemplo-flask-redis
+
+services:
+  redis:
+    image: redis:7-alpine
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 3s
+      timeout: 2s
+      retries: 10
+
+  web:
+    build:
+      context: .
+      target: builder
+    stop_signal: SIGINT
+    ports:
+      - "127.0.0.1:8000:8000"
+    depends_on:
+      redis:
+        condition: service_healthy
