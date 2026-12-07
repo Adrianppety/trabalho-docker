@@ -1,0 +1,11 @@
+{
+  "name": "tarefas-docker",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "dependencies": {
+    "redis": "5.10.0"
+  }
+}

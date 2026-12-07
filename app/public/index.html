@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lista de tarefas</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Lista de tarefas</h1>
+    <form id="form">
+      <label for="titulo">Nova tarefa</label>
+      <div class="input-row">
+        <input id="titulo" name="titulo" required maxlength="100" placeholder="Ex.: revisar o Docker Compose">
+        <button type="submit">Adicionar</button>
+      </div>
+    </form>
+    <p id="status" role="status"></p>
+    <ul id="tarefas" aria-label="Tarefas cadastradas"></ul>
+  </main>
+</body>
+</html>
